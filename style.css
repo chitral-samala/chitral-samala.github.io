@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -31,7 +32,7 @@ body {
 
 .weather-banner img {
   width: 100%;
-  height: clamp(180px, 46svh, 580px);
+  height: clamp(180px, 42svh, 580px);
   object-fit: cover;
   object-position: center 50%;
   display: block;
@@ -52,7 +53,7 @@ body {
 /* Circular profile picture */
 
 .profile-photo {
-  width: clamp(112px, 20svh, 170px);
+  width: clamp(112px, 17svh, 170px);
   aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
@@ -78,12 +79,59 @@ body {
 /* Welcome message */
 
 .welcome {
-  font-size: 24px;
+  font-size: clamp(18px, 2.5svh, 24px);
   font-style: italic;
-  margin: 28px 0 0;
+  margin: 22px 0 0;
   line-height: 1.5;
   color: #526276;
   text-align: center;
+}
+
+/* Homepage contact section */
+
+.home-contact {
+  margin-top: 19px;
+  text-align: center;
+}
+
+.contact-heading {
+  margin: 0 0 8px;
+  color: #14283f;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #14283f;
+  border-radius: 5px;
+  padding: 5px 18px;
+  color: #14283f;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.contact-links a:hover {
+  background: #14283f;
+  color: white;
+}
+
+.contact-links a:focus-visible {
+  outline: 2px solid #315b85;
+  outline-offset: 4px;
 }
 
 /* Navy blue navigation bar */
@@ -129,8 +177,8 @@ footer p {
 @media (max-width: 600px) {
 
   .weather-banner img {
-    height: 34svh;
-    min-height: 160px;
+    height: 30svh;
+    min-height: 150px;
   }
 
   .profile-photo {
@@ -147,6 +195,11 @@ footer p {
 
   .welcome {
     font-size: 21px;
+    margin-top: 16px;
+  }
+
+  .home-contact {
+    margin-top: 16px;
   }
 
   .home-navigation {
@@ -165,10 +218,10 @@ footer p {
 
 /* Smaller laptop screen adjustments */
 
-@media (max-height: 680px) and (min-width: 601px) {
+@media (max-height: 720px) and (min-width: 601px) {
 
   .weather-banner img {
-    height: 40svh;
+    height: 35svh;
     min-height: 140px;
   }
 
@@ -177,13 +230,20 @@ footer p {
   }
 
   .home-intro {
-    padding: 6px 14px 12px;
+    padding: 12px 16px 16px;
   }
 
   .welcome {
     font-size: 20px;
-    margin-top: 5px;
+    margin-top: 12px;
   }
+
+  .home-contact {
+    margin-top: 12px;
+  }
+}
+
+@media (max-height: 680px) and (min-width: 601px) {
 
   .home-intro h1 {
     margin: 7px 0 4px;
