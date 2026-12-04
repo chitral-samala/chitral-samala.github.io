@@ -32,8 +32,8 @@ body {
 .weather-banner img {
   width: 100%;
   height: clamp(180px, 46svh, 580px);
-  object-fit: contain;
-  object-position: center;
+  object-fit: cover;
+  object-position: center 50%;
   display: block;
 }
 
