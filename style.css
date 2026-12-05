@@ -615,6 +615,81 @@ footer p {
 }
 
 /* ========================================
+   PROJECTS PAGE
+   ======================================== */
+
+.projects-page {
+  max-width: 1100px;
+}
+
+/* Projects introductory statement */
+
+.projects-intro {
+  color: #526276;
+  font-size: 18px;
+  font-style: italic;
+  text-align: center;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0 10px 28px;
+  border-bottom: 1px solid #b4becb;
+}
+
+/* Individual project layout */
+
+.project-entry {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+  padding: 32px 0;
+  border-bottom: 1px solid #b4becb;
+}
+
+.project-entry:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* Project screenshots and video */
+
+.project-media {
+  min-width: 0;
+  width: 100%;
+}
+
+.project-media img,
+.project-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: white;
+  border: 1px solid #b4becb;
+  border-radius: 4px;
+  box-shadow: 0 3px 10px #14283f15;
+}
+
+/* Project titles and descriptions */
+
+.project-details {
+  min-width: 0;
+}
+
+.project-details h2 {
+  color: #14283f;
+  font-size: 23px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.project-details p {
+  color: #394b60;
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* ========================================
    KEYBOARD ACCESSIBILITY
    ======================================== */
 
@@ -622,7 +697,8 @@ footer p {
 .contact-links a:focus-visible,
 .recognition-link:focus-visible,
 .back-link:focus-visible,
-.research-thumbnail:focus-visible {
+.research-thumbnail:focus-visible,
+.project-media video:focus-visible {
   outline: 2px solid #315b85;
   outline-offset: 4px;
 }
@@ -639,6 +715,15 @@ footer p {
   }
 
   .research-details h2 {
+    font-size: 21px;
+  }
+
+  .project-entry {
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .project-details h2 {
     font-size: 21px;
   }
 }
@@ -786,6 +871,33 @@ footer p {
   .research-closing {
     font-size: 22px;
     margin-top: 26px;
+  }
+
+  /* Projects page mobile layout */
+
+  .projects-intro {
+    font-size: 16px;
+    padding-bottom: 24px;
+  }
+
+  .project-entry {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 26px 0;
+  }
+
+  .project-media {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .project-details h2 {
+    font-size: 21px;
+  }
+
+  .project-details p {
+    font-size: 15px;
+    line-height: 1.7;
   }
 }
 
