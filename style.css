@@ -59,7 +59,7 @@ body {
 }
 
 .home-entrance .weather-banner {
-  animation: soft-fade 360ms ease-out both;
+  animation: soft-fade 650ms ease-in-out both;
 }
 
 .home-entrance .profile-photo {
