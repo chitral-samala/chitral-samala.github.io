@@ -635,12 +635,12 @@ footer p {
   border-bottom: 1px solid #b4becb;
 }
 
-/* Individual project layout */
+/* Consistent two-column project layout */
 
 .project-entry {
   display: grid;
-  grid-template-columns: 320px minmax(0, 1fr);
-  align-items: start;
+  grid-template-columns: min(440px, 44%) minmax(0, 1fr);
+  align-items: center;
   gap: 32px;
   padding: 32px 0;
   border-bottom: 1px solid #b4becb;
@@ -651,17 +651,23 @@ footer p {
   padding-bottom: 0;
 }
 
-/* Project screenshots and video */
+/* Shared media column */
 
 .project-media {
   min-width: 0;
   width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
+
+/* Project screenshots and video */
 
 .project-media img,
 .project-media video {
   display: block;
   width: 100%;
+  max-width: 440px;
   height: auto;
   background: white;
   border: 1px solid #b4becb;
@@ -669,10 +675,18 @@ footer p {
   box-shadow: 0 3px 10px #14283f15;
 }
 
-/* Project titles and descriptions */
+/* Preserve the smaller tropical cyclone visual
+   without changing the shared column width */
+
+.project-entry:nth-of-type(3) .project-media img {
+  max-width: 320px;
+}
+
+/* Consistently aligned titles and descriptions */
 
 .project-details {
   min-width: 0;
+  width: 100%;
 }
 
 .project-details h2 {
@@ -719,8 +733,12 @@ footer p {
   }
 
   .project-entry {
-    grid-template-columns: 260px minmax(0, 1fr);
+    grid-template-columns: min(340px, 44%) minmax(0, 1fr);
     gap: 24px;
+  }
+
+  .project-entry:nth-of-type(3) .project-media img {
+    max-width: 260px;
   }
 
   .project-details h2 {
@@ -884,11 +902,20 @@ footer p {
     grid-template-columns: 1fr;
     gap: 20px;
     padding: 26px 0;
+    align-items: start;
+  }
+
+  .project-entry:last-child {
+    padding-bottom: 0;
   }
 
   .project-media {
-    max-width: 450px;
+    max-width: 440px;
     margin: 0 auto;
+  }
+
+  .project-entry:nth-of-type(3) .project-media img {
+    max-width: 320px;
   }
 
   .project-details h2 {
